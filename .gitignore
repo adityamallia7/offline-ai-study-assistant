@@ -1,0 +1,12 @@
+# Local vector database (your own notes; rebuilt from your PDFs)
+study_db/
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
